@@ -1,2 +1,9 @@
-# Set the default behavior, for example:
+# Set default behavior to automatically normalize line endings
 * text=auto
+
+# Ensure specific files have consistent line endings
+*.js text
+*.json text
+*.html text
+*.md text
+*.txt text
